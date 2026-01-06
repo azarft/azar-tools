@@ -1,0 +1,126 @@
+/* Dark-orange theme for azаr tool */
+
+.root {
+    -fx-font-family: "Segoe UI";
+
+    /* Base */
+    -fx-background: #141009;
+    -fx-base: #1a140c;
+    -fx-control-inner-background: #1a140c;
+
+    /* Accent */
+    -fx-accent: #ff9f1a;         /* orange-500 */
+    -fx-focus-color: #ff9f1a;
+    -fx-faint-focus-color: rgba(255, 159, 26, 0.25);
+}
+
+.brand-bar {
+    -fx-background-color: linear-gradient(to right, #130f0a, #1a140c);
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: rgba(255,255,255,0.06);
+}
+
+.brand-title {
+    -fx-font-weight: 700;
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+}
+
+.brand-subtitle {
+    -fx-text-fill: rgba(255,255,255,0.72);
+}
+
+.section-title {
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(255,255,255,0.86);
+}
+
+.label {
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(255,255,255,0.72);
+}
+
+.text-field, .text-area {
+    -fx-background-color: rgba(255,255,255,0.05);
+    -fx-text-fill: rgba(255,255,255,0.92);
+    -fx-highlight-fill: rgba(245, 158, 11, 0.35);
+    -fx-highlight-text-fill: white;
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: rgba(255, 159, 26, 0.85);
+}
+
+.button {
+    -fx-background-color: #1a140c;
+    -fx-text-fill: white;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 8 14 8 14;
+}
+
+.button:hover {
+    -fx-background-color: #241a10;
+    -fx-border-color: rgba(245, 158, 11, 0.35);
+}
+
+.progress-bar {
+    -fx-accent: #f59e0b;
+}
+
+.progress-bar .track {
+    -fx-background-color: #1a140c;
+    -fx-background-radius: 8;
+}
+
+.progress-bar .bar {
+    -fx-background-radius: 8;
+}
+
+.card {
+    -fx-padding: 12;
+    -fx-background-color: linear-gradient(to bottom, rgba(255,255,255,0.035), rgba(0,0,0,0.08));
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+
+.primary-button {
+    -fx-background-color: linear-gradient(to bottom, #3a260f, #2a1d0f);
+    -fx-border-color: rgba(255, 159, 26, 0.65);
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #452d12, #332312);
+    -fx-border-color: rgba(255, 159, 26, 0.95);
+}
+
+.slider .thumb {
+    -fx-background-color: #ff9f1a;
+    -fx-background-insets: 0;
+}
+
+.slider .track {
+    -fx-background-color: rgba(255,255,255,0.10);
+}
+
+.slider .axis {
+    -fx-tick-label-fill: rgba(255,255,255,0.76);
+}
+
+.hint {
+    -fx-text-fill: rgba(255,255,255,0.68);
+    -fx-font-size: 11px;
+}
+
+.footer {
+    -fx-border-width: 1 0 0 0;
+    -fx-border-color: rgba(255,255,255,0.06);
+    -fx-background-color: rgba(0,0,0,0.08);
+}
